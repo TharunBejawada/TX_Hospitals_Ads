@@ -13,7 +13,7 @@ export default function AdsFooter({ onSelectDepartment }) {
               width="117"
               height="113"
             />
-            <a href="tel:+919144514459">+91 91445 14459</a>
+            <a href="tel:+919429495117">+91 94294 95117</a>
             <a href="mailto:info@txhospitals.in">info@txhospitals.in</a>
             <a href="https://txhospitals.in/" target="_blank" rel="noopener noreferrer">
               txhospitals.in
@@ -57,7 +57,7 @@ export default function AdsFooter({ onSelectDepartment }) {
       </footer>
 
       <div className="bar">
-        <a href="tel:+919144514459">
+        <a href="tel:+919429495117">
           <svg className="i" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
           </svg>

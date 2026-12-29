@@ -434,7 +434,7 @@ export const FAQS = [
   },
   {
     q: "Is emergency care available 24/7?",
-    a: "Yes. Our Banjara Hills, Uppal, Kachiguda and Miyapur hospitals offer 24/7 emergency care. For an emergency, call +91 91445 14459.",
+    a: "Yes. Our Banjara Hills, Uppal, Kachiguda and Miyapur hospitals offer 24/7 emergency care. For an emergency, call +91 94294 95117.",
   },
   {
     q: "Do you offer robotic and minimally invasive surgery?",

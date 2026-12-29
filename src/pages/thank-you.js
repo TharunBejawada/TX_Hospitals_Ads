@@ -18,7 +18,7 @@ export default function ThankYou() {
         <title>Thank You | Appointment Request Received | TX Hospitals</title>
         <meta
           name="description"
-          content="Thank you for contacting TX Hospitals, Hyderabad. Our team will call you shortly to confirm your appointment. For urgent help, call +91 91445 14459."
+          content="Thank you for contacting TX Hospitals, Hyderabad. Our team will call you shortly to confirm your appointment. For urgent help, call +91 94294 95117."
         />
       </Head>
 
@@ -44,11 +44,11 @@ export default function ThankYou() {
                 Back to Homepage
               </Link>
               <a
-                href="tel:+919144514459"
+                href="tel:+919429495117"
                 className="flex-1 flex items-center justify-center gap-2 border-2 border-[#be185d] text-[#be185d] hover:bg-[#be185d] hover:text-white font-bold py-3.5 px-5 rounded-full transition text-sm"
               >
                 <Phone size={18} />
-                Call 91445 14459
+                Call +91 94294 95117
               </a>
             </div>
           </div>
