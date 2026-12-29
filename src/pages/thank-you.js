@@ -1,12 +1,9 @@
 import React, { useEffect } from "react";
 import Head from "next/head";
 import Link from "next/link";
-import { useRouter } from "next/router";
-import { CheckCircle, Home, User, Phone, MapPin, Stethoscope } from "lucide-react";
+import { CheckCircle, Home, Phone } from "lucide-react";
 
 export default function ThankYou() {
-  const router = useRouter();
-  const { name, mobile, branch, department } = router.query;
 
   useEffect(() => {
     window.scrollTo({ left: 0, top: 0, behavior: "smooth" });
@@ -38,43 +35,6 @@ export default function ThankYou() {
           </div>
 
           <div className="p-6 sm:p-8">
-            {(name || mobile || branch || department) && (
-              <div className="space-y-3 bg-[#fdf2f8]/70 p-5 rounded-2xl border border-[#f0d3e0] mb-6 text-sm">
-                {name && (
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="flex items-center gap-2 text-[#5f5a5d] font-medium">
-                      <User size={16} className="text-[#be185d]" /> Name
-                    </span>
-                    <span className="font-bold text-[#2b2529]">{name}</span>
-                  </div>
-                )}
-                {mobile && (
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="flex items-center gap-2 text-[#5f5a5d] font-medium">
-                      <Phone size={16} className="text-[#be185d]" /> Mobile
-                    </span>
-                    <span className="font-bold text-[#2b2529]">{mobile}</span>
-                  </div>
-                )}
-                {branch && (
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="flex items-center gap-2 text-[#5f5a5d] font-medium">
-                      <MapPin size={16} className="text-[#be185d]" /> Branch
-                    </span>
-                    <span className="font-bold text-[#2b2529]">{branch}</span>
-                  </div>
-                )}
-                {department && (
-                  <div className="flex items-center justify-between gap-4">
-                    <span className="flex items-center gap-2 text-[#5f5a5d] font-medium">
-                      <Stethoscope size={16} className="text-[#be185d]" /> Department
-                    </span>
-                    <span className="font-bold text-[#2b2529]">{department}</span>
-                  </div>
-                )}
-              </div>
-            )}
-
             <div className="flex flex-col sm:flex-row gap-3">
               <Link
                 href="/"
